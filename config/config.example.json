@@ -1,0 +1,17 @@
+{
+  "wallpaper_dir": "~/Pictures/AutoWallpapers",
+  "interval_minutes": 10,
+  "enabled_categories": [
+    "Anime",
+    "Nature",
+    "Ocean",
+    "Sunsets",
+    "Cars",
+    "Minimalist",
+    "Space",
+    "Misc"
+  ],
+  "picture_options": "zoom",
+  "change_on_start": true,
+  "paused": false
+}

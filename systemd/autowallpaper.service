@@ -1,0 +1,16 @@
+[Unit]
+Description=Automated Dynamic Wallpaper Manager
+Requires=dbus.socket
+After=dbus.socket graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+Environment=PYTHONUNBUFFERED=1
+ExecStart=%h/.local/bin/autowallpaper daemon
+ExecReload=/bin/kill -HUP $MAINPID
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target

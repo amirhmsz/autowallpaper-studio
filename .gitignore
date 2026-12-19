@@ -1,0 +1,54 @@
+# Python bytecode and packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Runtime state, logs, caches, backups, and crash artifacts
+*.log
+*.bak
+*.tmp
+*.crash
+*.core
+state.json
+daemon.pid
+autowallpaper.lock
+.cache/
+
+# Personal wallpaper collections (keep images out of the repository)
+wallpapers/
+AutoWallpapers/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store

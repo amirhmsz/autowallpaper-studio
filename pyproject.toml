@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autowallpaper-studio"
+version = "1.0.0"
+description = "Automated dynamic desktop wallpaper manager and PySide6 studio GUI for Ubuntu/Linux"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6>=6.5",
+    "Pillow>=10.0",
+]
+keywords = ["wallpaper", "ubuntu", "gnome", "desktop", "pyside6", "systemd"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: X11 Applications :: Qt",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Desktop Environment",
+]
+
+[project.scripts]
+autowallpaper = "autowallpaper.cli:main"
+
+[project.gui-scripts]
+autowallpaper-studio = "autowallpaper_studio.app:main"
+
+[tool.setuptools.packages.find]
+include = ["autowallpaper*", "autowallpaper_studio*"]

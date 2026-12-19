@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=AutoWallpaper Studio
+GenericName=Dynamic Wallpaper Manager
+Comment=Manage wallpapers, rotation intervals, categories, and service status
+Exec=autowallpaper-studio
+Icon=autowallpaper-studio
+Terminal=false
+Categories=Settings;DesktopSettings;Qt;
+Keywords=wallpaper;background;desktop;anime;rotation;autowallpaper;
+StartupNotify=true
+StartupWMClass=autowallpaper-studio

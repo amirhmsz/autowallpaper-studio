@@ -6,6 +6,30 @@ AutoWallpaper Studio pairs a `systemd` user daemon (`autowallpaper`) with a nati
 
 ---
 
+## Screenshots
+
+### Dashboard
+Live overview of your active wallpaper, resolution and file details, one-click **Next Wallpaper** switching, **Pause / Resume** control, and rotation countdown.
+
+![AutoWallpaper Studio Dashboard](assets/screenshots/dashboard.webp)
+
+### Wallpaper Gallery
+Browse your local wallpaper collection with category filter chips, filename search, resolution badges, and one-click wallpaper applying.
+
+![AutoWallpaper Studio Wallpaper Gallery](assets/screenshots/gallery.webp)
+
+### Category Management
+Enable or disable wallpaper categories with animated switches, view available image counts, and automatically detect newly added images.
+
+![AutoWallpaper Studio Category Management](assets/screenshots/categories.webp)
+
+### Rotation & Service Settings
+Configure preset or custom rotation intervals and start, stop, restart, or toggle login autostart for `autowallpaper.service`.
+
+![AutoWallpaper Studio Rotation & Service Settings](assets/screenshots/settings.webp)
+
+---
+
 ## Features
 
 - **Dark Desktop Studio (PySide6 / Qt 6):** Sidebar navigation, high-DPI rounded image previews, animated toggle switches, and non-blocking background workers.
@@ -202,7 +226,12 @@ autowallpaper-studio/
 │   ├── main_window.py
 │   ├── theme.py
 │   └── widgets.py
-├── assets/                     # Desktop entry & vector SVG icon
+├── assets/                     # Desktop entry, vector SVG icon, & screenshots
+│   ├── screenshots/
+│   │   ├── categories.webp
+│   │   ├── dashboard.webp
+│   │   ├── gallery.webp
+│   │   └── settings.webp
 │   ├── autowallpaper-studio.desktop
 │   └── autowallpaper-studio.svg
 ├── config/

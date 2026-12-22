@@ -45,6 +45,7 @@ AutoWallpapers/
 *.png
 *.webp
 *.bmp
+!assets/screenshots/*.webp
 
 # IDE & OS files
 .vscode/
